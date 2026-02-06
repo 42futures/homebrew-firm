@@ -1,26 +1,26 @@
 class Firm < Formula
   desc "Text-based work management system for technologists"
   homepage "https://github.com/42futures/firm"
-  version "0.4.0"
+  version "0.5.0"
   license "AGPL-3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/42futures/firm/releases/download/0.4.0/firm-darwin-amd64.tar.gz"
-      sha256 "70f742ec8d7044d07dab479c7f20cdb16cc3e3667d3063f95a072d8a2641d1d2"
+      url "https://github.com/42futures/firm/releases/download/0.5.0/firm-darwin-amd64.tar.gz"
+      sha256 "0600a903c91d2c2ea3ea57754eec7b81b0e6a76574ab0778632adb841a9e39e6"
     else
-      url "https://github.com/42futures/firm/releases/download/0.4.0/firm-darwin-arm64.tar.gz"
-      sha256 "052381b0ba1f4c9f7efd87388bff436fd65217fa3799f8646f211a04d9cabbe9"
+      url "https://github.com/42futures/firm/releases/download/0.5.0/firm-darwin-arm64.tar.gz"
+      sha256 "534d1c42e3e26e1caec8b30a400074a3d9ab1bba537094aa4e968935a3938fbf"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/42futures/firm/releases/download/0.4.0/firm-linux-amd64.tar.gz"
-      sha256 "a9a567f62466cd3b01da724dab4dcf0219957514c669aa98de572f9a1f088d8f"
+      url "https://github.com/42futures/firm/releases/download/0.5.0/firm-linux-amd64.tar.gz"
+      sha256 "2ef50f7bcc16916feef2e16391a0d07ddf52e6664d79191ed5827a1db3fa8caa"
     else
-      url "https://github.com/42futures/firm/releases/download/0.4.0/firm-linux-arm64.tar.gz"
-      sha256 "df17516bdc819460d73c1d5a788d4cec0566a5f11379f127ece6de20d278b4a1"
+      url "https://github.com/42futures/firm/releases/download/0.5.0/firm-linux-arm64.tar.gz"
+      sha256 "59df8036fbefa2c033a60bdc55a732f30df3ff5cf77688b3195b5396702ea6ac"
     end
   end
 
